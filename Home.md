@@ -15,4 +15,4 @@ Java-Deobfuscator is a program that deobfuscates obfuscated Java bytecodes, make
 ## How to use?
 You can start reading tutorials to learn how to use Java-Deobfuscator.
 
-[Getting Started](Getting-Started)
+[Next - Getting Started](Getting-Started)
