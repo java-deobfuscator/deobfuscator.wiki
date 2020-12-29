@@ -42,7 +42,7 @@ As mentioned earlier, we won't actually deobfuscate any jar now. But we will con
 * Replace `input.jar` with your jar's path
 * Replace `output.jar` with a path
 * (_Optional_) You can use input and output folders you've created earlier
-* (_Warn_) You need to use backslashes(`\`) instead of normal slashes(`/`) while writing paths
+* On Windows, You will need to use backslashes(`\`) instead of forward slashes(`/`) while writing paths.
 * Look for [transformers](https://github.com/java-deobfuscator/deobfuscator/tree/master/src/main/java/com/javadeobfuscator/deobfuscator/transformers) you need.
 * Replace `[fully-qualified-name-of-transformer]` with fully qualified names of the transformers that you've chosen
 
