@@ -72,4 +72,4 @@ path:
 
 Now, you know how to use **Java-Deobfuscator**, even if we didn't actually deobfuscate something. In the next tutorial, you will try to deobfuscate an actual jar with the corresponding transformers given.
 
-[Next Tutorial](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[Next Tutorial - Deobfuscation](Deobfuscation)
