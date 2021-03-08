@@ -16,3 +16,4 @@ Or you can use: [www.javadecompilers.com](http://www.javadecompilers.com/)
 
 ## Common Errors
 //TODO
+https://github.com/java-deobfuscator/deobfuscator/tree/master/commonerrors
