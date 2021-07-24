@@ -34,8 +34,9 @@ As mentioned earlier, we won't actually deobfuscate any jar now. But we will con
 ![desc](https://raw.githubusercontent.com/java-deobfuscator/deobfuscator-gui/master/swing.png)
 * Select your input and output jars
 * Select the transformers that you've chosen
+* Some transformers have specific options, right-click on selected transformers to see and edit those.
 * (_Optional_) Most deobfuscation processes require `rt.jar`, so you may have to add it in `Path` tab. Something like `C:/Program/Files/Java/jdk{version}/jre/lib/rt.jar` on Windows. 
-* (_Info_) You can save and load configs by using the corresponding buttons
+* (_Info_) You can save and load configs by using the corresponding buttons. In the top menu you can set whether the gui should save its configuration on close automatically.
 
 ### Using a configuration file
 * Open `config.yaml`
