@@ -15,5 +15,4 @@ And some amazing tools you can use: [Recaf](https://github.com/Col-E/Recaf), [Th
 Or you can use: [www.javadecompilers.com](http://www.javadecompilers.com/)
 
 ## Common Errors
-//TODO
-https://github.com/java-deobfuscator/deobfuscator/tree/master/commonerrors
+If you got an error, it may be because you did not apply the correct transformers in the correct order. Our common errors folder [here](https://github.com/java-deobfuscator/deobfuscator/tree/master/commonerrors) contains instructions for what to do when encountering errors.
